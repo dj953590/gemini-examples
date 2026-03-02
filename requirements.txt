@@ -1,0 +1,20 @@
+textwrap3~=0.9.2
+python-dotenv
+dynaconf~=3.2.6
+pydantic~=2.10.4
+celery~=5.4.0
+tenacity~=9.0.0
+rich~=13.9.4
+numpy~=1.26.4
+aiofiles~=24.1.0
+pathlib2~=2.3.6
+fastapi~=0.115.10
+
+# packages for web server
+uvicorn~=0.34.0
+httpx~=0.28.1
+# packages for docs parser and vision parser
+ruff~=0.9.3
+chromadb~=0.6.3
+boto3
+botocore

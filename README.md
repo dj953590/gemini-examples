@@ -1,0 +1,1 @@
+## examples of gemini capabilities
